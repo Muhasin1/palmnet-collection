@@ -29,7 +29,7 @@ def login():
         username = request.form['username']
         password = request.form['password']
 
-        if username == 'admin' and password == '1234':
+        if username == 'admin' and password == '....':
             session['logged_in'] = True
             return redirect('/')
         else:
